@@ -29,7 +29,7 @@ namespace ESCP.Core
                 pawn.relations.everSeenByPlayer = true;
 
             Ideo factionIdeo = faction.ideos?.PrimaryIdeo;
-            if (factionIdeo != null && pawn.Ideo != factionIdeo)
+            if (factionIdeo != null && !factionIdeo.hidden && pawn.Ideo != factionIdeo)
                 pawn.ideo.SetIdeo(factionIdeo);
 
             faction.leader = pawn;

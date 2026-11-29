@@ -4,11 +4,46 @@
     <IdeoIconDef MayRequire="Ludeon.RimWorld.Ideology">
         <defName>ESCP_Icon_EightDivines</defName>
         <iconPath>UI/Structures/ESCP_OriginDivinesEight</iconPath>
+        <memes>
+            <li>ESCP_Meme_EightDivines</li>
+            <li>ESCP_Structure_OriginDivinesEight</li>
+            <li MayRequire="Rick.ESCP.Greybeards">ESCP_Meme_WayOfTheVoice</li>
+        </memes>
     </IdeoIconDef>
 
     <IdeoIconDef MayRequire="Ludeon.RimWorld.Ideology">
         <defName>ESCP_Icon_NineDivines</defName>
         <iconPath>UI/Structures/ESCP_OriginDivinesNine</iconPath>
+        <memes>
+            <li>ESCP_Meme_NineDivines</li>
+            <li>ESCP_Structure_OriginDivinesNine</li>
+        </memes>
+    </IdeoIconDef>
+
+    <IdeoIconDef MayRequire="Ludeon.RimWorld.Ideology">
+        <defName>ESCP_Icon_LorkhanCult</defName>
+        <iconPath>UI/Structures/ESCP_OriginLorkhanCult</iconPath>
+        <memes>
+            <li>ESCP_Meme_OldWays</li>
+            <li>ESCP_Structure_OriginLorkhanCult</li>
+        </memes>
+    </IdeoIconDef>
+
+    <IdeoIconDef MayRequire="Ludeon.RimWorld.Ideology">
+        <defName>ESCP_Icon_DaedricCult</defName>
+        <iconPath>UI/Structures/ESCP_OriginDaedricCult</iconPath>
+        <memes>
+            <li>ESCP_Structure_OriginDaedricCult</li>
+            <li MayRequire="Rick.ESCP.Dunmer">ESCP_Meme_Reclamations</li>
+        </memes>
+    </IdeoIconDef>
+
+    <IdeoIconDef MayRequire="Ludeon.RimWorld.Ideology,Rick.ESCP.Khajiit">
+        <defName>ESCP_Icon_KhajiitMoons</defName>
+        <iconPath>Things/UI/Ideology/ESCP_Khajiit_Moons</iconPath>
+        <memes>
+            <li>ESCP_Meme_KhajiitMoons</li>
+        </memes>
     </IdeoIconDef>
 
 </Defs>
